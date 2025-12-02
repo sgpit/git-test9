@@ -1,0 +1,9 @@
+out/
+.idea/
+GitTest9.iml
+**/*.log
+cloned-fit-test9.iml
+
+# Default ignored files
+/shelf/
+/workspace.xml
